@@ -1,6 +1,3 @@
-# ABCDH Technologies
-
-
 ## Equipo
 
 Adrián Casillas Guzmán - A01234644
