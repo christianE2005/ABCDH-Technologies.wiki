@@ -1,4 +1,3 @@
-# Keko app Wiki
 ABCDH Technologies
 
 ## Visión
