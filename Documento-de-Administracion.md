@@ -4,4 +4,4 @@
 3. Roadmap del proyecto
 
 ## Link al documento:
-[Documento de Administración.pdf](https://github.com/user-attachments/files/25533718/Documento.de.Administracion.pdf)
+[Documento de Administración.pdf](https://github.com/user-attachments/files/25536734/Documento.de.Administracion.pdf)
