@@ -1,1 +1,1 @@
-Bienvenidos al ABCDH Project Manager Wiki.
+Bienvenidos al Project Intelligence Platform Wiki.
