@@ -10,5 +10,5 @@
 9. Item Pass/Fail Criteria
 10. Test Deliverables
 
-## Link al documento:
+## Descarga del documento:
 [Plan de Pruebas.pdf](https://github.com/user-attachments/files/25537815/Plan.de.Pruebas.pdf)
