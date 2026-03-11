@@ -4,6 +4,6 @@
 3. Requisitos específicos
 4. Apéndices
 
-## Link al documento:
+## Descarga del documento:
 [SRST_IEEE830_ABCDHtechnologies.docx.pdf](https://github.com/user-attachments/files/25885250/SRST_IEEE830_ABCDHtechnologies.docx.pdf)
 
