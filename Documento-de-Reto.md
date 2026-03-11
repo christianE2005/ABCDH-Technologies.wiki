@@ -3,5 +3,5 @@
 2. User Persona
 3. Matriz de Visibilidad
 
-## Link al documento:
+## Descarga del documento:
 [Documento de Reto.pdf](https://github.com/user-attachments/files/25502762/Documento.de.Reto.pdf)
