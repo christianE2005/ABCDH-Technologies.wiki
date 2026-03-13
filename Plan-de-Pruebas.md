@@ -11,4 +11,4 @@
 10. Test Deliverables
 
 ## Descarga del documento:
-[Plan de Pruebas.pdf](https://github.com/user-attachments/files/25537815/Plan.de.Pruebas.pdf)
+[Plan de Pruebas.pdf](https://github.com/user-attachments/files/25958682/Plan.de.Pruebas.pdf)
