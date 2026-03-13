@@ -2,13 +2,16 @@
 1. Referencias
 2. Introducción
 3. Alcance
-4. Test Items
-5. Software Risk Issues
-6. Features to be Tested
-7. Features not to be Tested
-8. Approach
-9. Item Pass/Fail Criteria
-10. Test Deliverables
+4. Items de Prueba
+5. Funcionalidades a ser probadas
+6. Funcionalidades que no serán probadas
+7. Necesidades ambientales
+8. Criterio de aprobación / rechazo
+9. Entregables
+10. Responsabilidades
+11. Calendario
+12. Riesgos de planificación y contingencias
 
 ## Descarga del documento:
-[Plan de Pruebas.pdf](https://github.com/user-attachments/files/25958682/Plan.de.Pruebas.pdf)
+[Plan de Pruebas.pdf](https://github.com/user-attachments/files/25959281/Plan.de.Pruebas.pdf)
+
