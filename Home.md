@@ -1,10 +1,10 @@
-# 🧠 Project Intelligence Platform
+# Project Intelligence Platform
 
-## 📌 Descripción del proyecto
+## Descripción del proyecto
 
 ---
 
-### 🏷️ Nombre del sistema
+### Nombre del sistema
 
 **Project Intelligence Platform (PIP)**
 
