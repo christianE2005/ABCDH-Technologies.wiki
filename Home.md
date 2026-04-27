@@ -10,7 +10,7 @@
 
 ### Problema que resuelve
 
-En la empresa X, los equipos de desarrollo utilizan múltiples herramientas para la gestión de proyectos, seguimiento de tareas, control de código y análisis. Esta fragmentación genera varios problemas clave:
+En Tech Mahindra, los equipos de desarrollo utilizan múltiples herramientas para la gestión de proyectos, seguimiento de tareas, control de código y análisis. Esta fragmentación genera varios problemas clave:
 
 - Dificultad para consolidar información de distintos sistemas  
 - Falta de estandarización en procesos entre equipos  
@@ -45,7 +45,7 @@ La plataforma incluye:
 
 # Equipo del Proyecto
 
-A continuación se presenta la estructura base del equipo de trabajo para **Project Intelligence Platform**.
+A continuación se presenta la estructura base del equipo de trabajo **ABCDH Technologies** para **Project Intelligence Platform**.
 
 ---
 
