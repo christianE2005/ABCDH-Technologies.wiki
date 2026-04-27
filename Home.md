@@ -22,6 +22,7 @@ En la empresa X, los equipos de desarrollo utilizan múltiples herramientas para
 Como resultado, la toma de decisiones se vuelve más lenta y menos precisa.
 
 La plataforma **Project Intelligence Platform** busca resolver estos desafíos mediante la centralización de herramientas y la integración de procesos en un solo sistema, facilitando la generación de reportes, mejorando la visibilidad y habilitando capacidades inteligentes de análisis.
+
 ---
 
 ### Objetivo general
