@@ -2,8 +2,6 @@
 
 ## Descripción del proyecto
 
----
-
 ### Nombre del sistema
 
 **Project Intelligence Platform (PIP)**
