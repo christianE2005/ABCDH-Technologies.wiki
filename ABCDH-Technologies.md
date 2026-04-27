@@ -1,12 +1,12 @@
-# 👥 Equipo del Proyecto
+# Equipo del Proyecto
 
 A continuación se presenta la estructura base del equipo de trabajo para **Project Intelligence Platform**.
 
 ---
 
-## 🧩 Integrantes
+## Integrantes
 
-### 🧑‍💼 Product Owner (PO)
+### Product Owner (PO)
 
 - **Nombre:** Adrián Casillas Guzmán
 - **Matrícula:** A01234644
@@ -19,7 +19,7 @@ A continuación se presenta la estructura base del equipo de trabajo para **Proj
 
 ---
 
-### 🧑‍🏫 Scrum Master (SM)
+### Scrum Master (SM)
 
 - **Nombre:** Christian Eduardo Hernandez De Avila
 - **Matrícula:** A01231399
@@ -32,7 +32,7 @@ A continuación se presenta la estructura base del equipo de trabajo para **Proj
 
 ---
 
-### 👨‍💻 Developer 1
+### Developer 1
 
 - **Nombre:** Dini Chen Huang Ning
 - **Matrícula:** A01236010
@@ -45,7 +45,7 @@ A continuación se presenta la estructura base del equipo de trabajo para **Proj
 
 ---
 
-### 👨‍💻 Developer 2
+### Developer 2
 
 - **Nombre:** Carlos Gabriel Borja Ruiz
 - **Matrícula:** A01231557
@@ -58,7 +58,7 @@ A continuación se presenta la estructura base del equipo de trabajo para **Proj
 
 ---
 
-### 👨‍💻 Developer 3
+### Developer 3
 
 - **Nombre:** Héctor Jesús Gutiérrez Valencia
 - **Matrícula:** A01738381
